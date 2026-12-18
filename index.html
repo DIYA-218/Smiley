@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drawing Application</title>
+  <link rel="stylesheet" href="drawing.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>🎨 Drawing Studio</h1>
+      <p>Pick a tool, choose a color and start drawing</p>
+    </header>
+
+    <section class="toolbar" aria-label="Drawing tools">
+      <div class="group">
+        <span class="label">Shape</span>
+        <div class="tools">
+          <button class="tool active" data-tool="pen" title="Freehand pen">✏️ Pen</button>
+          <button class="tool" data-tool="line" title="Line">📏 Line</button>
+          <button class="tool" data-tool="rect" title="Rectangle">⬛ Rectangle</button>
+          <button class="tool" data-tool="circle" title="Circle">⚪ Circle</button>
+          <button class="tool" data-tool="eraser" title="Eraser">🧽 Erase</button>
+        </div>
+      </div>
+
+      <div class="group">
+        <label class="label" for="color">Color</label>
+        <input type="color" id="color" value="#4f46e5" />
+      </div>
+
+      <div class="group">
+        <label class="label" for="width">Line width: <span id="widthValue">4</span>px</label>
+        <input type="range" id="width" min="1" max="40" value="4" />
+      </div>
+
+      <div class="group actions">
+        <button id="undo" class="action">↩ Undo</button>
+        <button id="clear" class="action danger">🗑 Clear Canvas</button>
+        <button id="save" class="action primary">⬇ Save</button>
+      </div>
+    </section>
+
+    <div class="canvas-wrap">
+      <canvas id="canvas" width="1000" height="560"></canvas>
+    </div>
+  </main>
+
+  <script src="drawing.js"></script>
+</body>
+</html>

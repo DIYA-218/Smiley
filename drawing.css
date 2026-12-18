@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed 50%, #db2777);
+  padding: 20px 14px;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 1040px;
+}
+
+.header {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.header h1 {
+  font-size: 2rem;
+}
+
+.header p {
+  opacity: 0.85;
+  margin-top: 4px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 28px;
+  align-items: flex-end;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 16px 20px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  margin-bottom: 16px;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+button {
+  font-family: inherit;
+  font-size: 0.9rem;
+  border: 2px solid #e5e7eb;
+  background: #fff;
+  color: #1f2937;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+button:hover {
+  border-color: #a78bfa;
+  background: #f5f3ff;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+.tool.active {
+  background: #6d28d9;
+  border-color: #6d28d9;
+  color: #fff;
+}
+
+input[type="color"] {
+  width: 56px;
+  height: 40px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 2px;
+  background: #fff;
+  cursor: pointer;
+}
+
+input[type="range"] {
+  width: 160px;
+  accent-color: #6d28d9;
+  cursor: pointer;
+}
+
+.actions {
+  flex-direction: row;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.action.danger {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: #fff;
+}
+
+.action.danger:hover {
+  background: #ef4444;
+}
+
+.action.primary {
+  background: #db2777;
+  border-color: #db2777;
+  color: #fff;
+}
+
+.action.primary:hover {
+  background: #ec4899;
+}
+
+.canvas-wrap {
+  background: #fff;
+  border-radius: 18px;
+  padding: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #fff;
+  cursor: crosshair;
+  touch-action: none; /* lets touch screens draw without scrolling */
+}
+
+@media (max-width: 640px) {
+  .actions {
+    margin-left: 0;
+  }
+  .header h1 {
+    font-size: 1.5rem;
+  }
+}
